@@ -71,21 +71,6 @@ library-tracker/
 └── README.md
 ```
 
-## Upload to GitHub
-
-Create an empty repository on GitHub. In a terminal opened in the project folder, run:
-
-```bash
-git init
-git add library_tracker.py books.csv members.csv transactions.csv README.md
-git commit -m "Add library book return and fine tracker"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Replace the remote URL with the one GitHub provides for your repository. Complete GitHub's sign-in prompt if asked.
-
 ## Scope and future improvements
 
 This is a local, single-user console program. It stores records in CSV files and has no database, network service, or graphical interface. The project report identifies possible future improvements such as stronger CSV data checks, loan renewals and part-payments, SQLite storage, due-date reminders, charts, and a graphical or web interface.
